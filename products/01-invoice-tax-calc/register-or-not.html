@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>インボイス登録した場合の納税額はいくら？2割特例・簡易課税・本則を比較｜登録しない場合との差額</title>
+<meta name="description" content="インボイス（適格請求書発行事業者）に登録すると消費税の納税額はいくら増える？年間売上と経費から2割特例・簡易課税・本則課税の納税額を無料で試算し、登録しない場合に取引先が負う負担と比較します。">
+<link rel="canonical" href="https://invoice.tascube.win/register-or-not.html">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:12px 0 4px;font-weight:600}
+input,select{width:100%;padding:10px;font-size:1rem;box-sizing:border-box}
+table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #ccc;padding:8px;text-align:right}th:first-child,td:first-child{text-align:left}
+.note{font-size:.85rem;color:#555}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"インボイス登録すると納税額はいくらになりますか？","acceptedAnswer":{"@type":"Answer","text":"課税売上に含まれる消費税額から、2割特例なら80%、簡易課税ならみなし仕入率分、本則課税なら実際の仕入・経費の消費税を差し引いた額が納税額です。本ページで年間売上と経費から試算できます。"}},
+{"@type":"Question","name":"2割特例はいつまで使えますか？","acceptedAnswer":{"@type":"Answer","text":"免税事業者がインボイス登録で課税事業者になった場合の激変緩和措置で、個人事業主は2026年分の申告まで、法人は2026年9月30日を含む課税期間までが対象です。"}}
+]}</script>
+</head>
+<body>
+<p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
+<h1>インボイス登録すると納税額はいくら？登録しない場合との比較</h1>
+<p>免税事業者が登録を検討するときの目安です。金額は<strong>税込</strong>で入力してください。</p>
+<label for="s">年間の課税売上（税込・円）</label>
+<input id="s" type="number" min="0" inputmode="numeric" value="4400000">
+<label for="p">年間の課税仕入・経費（税込・円。本則課税の計算用）</label>
+<input id="p" type="number" min="0" inputmode="numeric" value="1100000">
+<label for="k">簡易課税の事業区分（みなし仕入率）</label>
+<select id="k">
+<option value="0.9">第1種 卸売業 90%</option>
+<option value="0.8">第2種 小売業 80%</option>
+<option value="0.7">第3種 製造業等 70%</option>
+<option value="0.6">第4種 その他 60%</option>
+<option value="0.5" selected>第5種 サービス業等 50%</option>
+<option value="0.4">第6種 不動産業 40%</option>
+</select>
+<label for="r">登録しない場合の取引先の控除割合（経過措置）</label>
+<select id="r">
+<option value="0.8">〜2026/9/30：80%</option>
+<option value="0.5" selected>2026/10/1〜2029/9/30：50%</option>
+<option value="0">2029/10/1〜：0%</option>
+</select>
+<table id="res"><tbody></tbody></table>
+<p class="note">※ 標準税率10%の課税取引として概算（軽減税率・端数処理・売上が1,000万円超の場合の判定は考慮しません）。2割特例は適用期間・対象に制限があります。登録しない場合は、取引先が控除できない分が値引き要求などの形で返ってくる可能性があります。本ツールは参考用の概算で、税務アドバイスではありません。入力値は送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>インボイス登録すると納税額はいくらになる？</h3>
+<p>課税売上に含まれる消費税から、2割特例なら80%、簡易課税ならみなし仕入率分、本則課税なら実際の仕入・経費の消費税を差し引いた額です。</p>
+<h3>2割特例はいつまで？</h3>
+<p>個人事業主は2026年分の申告まで、法人は2026年9月30日を含む課税期間までが対象です。2027年分以降は簡易課税か本則課税での比較が必要です。</p>
+</section>
+<p class="note">制度の詳細は国税庁の公表資料をご確認ください。</p>
+<section class="note" style="margin-top:2rem;padding:1rem;border:1px solid #ddd;border-radius:8px">
+<h2 style="font-size:1rem">開業・法人化の準備：独自ドメインメールと公式サイト</h2>
+<p>インボイス登録に合わせて、請求書の発行元として信頼される独自ドメインのメール・公式サイトを用意する方も多いです。適格請求書・領収書の発行にも対応したレンタルサーバーの一例です。</p>
+<p>【PR・広告】<A HREF="https://px.a8.net/svt/ejp?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" rel="nofollow">おすすめレンタルサーバー 『iCLUSTA+ byGMO』の詳しくはこちら</A><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" alt=""></p>
+</section>
+<script>
+const $=id=>document.getElementById(id),yen=n=>Math.floor(n).toLocaleString("ja-JP")+"円";
+function calc(){
+ const s=+$("s").value||0,p=+$("p").value||0,k=+$("k").value,r=+$("r").value,out=s/1.1*0.1;
+ const a=out*0.2,b=out*(1-k),c=Math.max(0,out-p/1.1*0.1),loss=out*(1-r);
+ const rows=[["売上に含まれる消費税額",out],["① 2割特例の納税額",a],["② 簡易課税の納税額",b],["③ 本則課税の納税額",c],["登録した場合の最小納税額（①〜③）",Math.min(a,b,c)],["登録しない場合に取引先が負担する消費税（参考）",loss]];
+ $("res").tBodies[0].innerHTML=rows.map(x=>`<tr><td>${x[0]}</td><td>${yen(x[1])}</td></tr>`).join("");
+}
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",calc));calc();
+</script>
+</body>
+</html>
