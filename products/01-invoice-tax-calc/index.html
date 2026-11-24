@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>インボイス 消費税 納税額シミュレーター｜2割特例・簡易課税・本則課税を比較</title>
+<meta name="description" content="フリーランス・個人事業主向け。課税売上と仕入を入力するだけで、2割特例・簡易課税・本則課税の消費税納税額を一括比較。無料・登録不要・入力データは送信されません。">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:12px 0 4px;font-weight:600}
+input,select{width:100%;padding:10px;font-size:1rem;box-sizing:border-box}
+table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #ccc;padding:8px;text-align:right}th:first-child,td:first-child{text-align:left}
+.best{background:#e6f7e6;font-weight:700}.note{font-size:.85rem;color:#555}
+.box{background:#f5f5f5;padding:12px;border-radius:8px;margin:16px 0}
+</style>
+</head>
+<body>
+<h1>インボイス 消費税 納税額シミュレーター</h1>
+<p>課税売上と課税仕入（いずれも<strong>税抜</strong>・年間合計）を入力すると、3つの計算方法で納税額を比較します。</p>
+<label for="sales">年間の課税売上（税抜・円）</label>
+<input id="sales" type="number" min="0" inputmode="numeric" value="5000000">
+<label for="buy">年間の課税仕入・経費（税抜・円）</label>
+<input id="buy" type="number" min="0" inputmode="numeric" value="1000000">
+<label for="biz">簡易課税の事業区分</label>
+<select id="biz">
+<option value="0.9">第1種 卸売業（みなし仕入率90%）</option>
+<option value="0.8">第2種 小売業・農林水産業（80%）</option>
+<option value="0.7">第3種 製造業・建設業等（70%）</option>
+<option value="0.6">第4種 飲食店業・その他（60%）</option>
+<option value="0.5" selected>第5種 サービス業・運輸通信業・金融保険業（50%）</option>
+<option value="0.4">第6種 不動産業（40%）</option>
+</select>
+<table id="res"><thead><tr><th>方式</th><th>納税額（円）</th></tr></thead><tbody></tbody></table>
+<div class="box">
+<strong>免税事業者からの仕入の経過措置</strong>（本則課税のみ）<br>
+インボイスのない仕入のうち、税込金額を入力：
+<input id="nonInv" type="number" min="0" inputmode="numeric" value="0">
+<select id="rate"><option value="0.8">2026/9/30まで：80%控除</option><option value="0.7" selected>2026/10/1〜2029/9/30：70%控除</option></select>
+<div id="nonInvOut" class="note"></div>
+</div>
+<p class="note">※ 売上・仕入とも標準税率10%の課税取引として概算します（軽減税率・端数処理・地方消費税の按分は考慮しません。消費税7.8%＋地方消費税2.2%の合計で表示）。<br>
+※ 2割特例は、インボイス発行事業者となった免税事業者が対象で、個人事業主は2026年（令和8年）分の申告までの適用です。課税期間や適用可否は必ず国税庁の最新情報・税理士にご確認ください。<br>
+※ 本ツールは参考用の概算であり、税務アドバイスではありません。入力値はお使いのブラウザ内でのみ処理され、送信されません。</p>
+<script>
+const $=id=>document.getElementById(id),yen=n=>Math.floor(n).toLocaleString("ja-JP");
+function calc(){
+ const s=+$("sales").value||0,b=+$("buy").value||0,m=+$("biz").value||0;
+ const out=s*0.1,inp=b*0.1;
+ const non=+$("nonInv").value||0,nr=+$("rate").value;
+ const nonTax=non/1.1*0.1*nr;
+ const rows=[
+  ["本則課税（仕入税額控除あり）",Math.max(0,out-inp-nonTax)],
+  ["簡易課税",Math.max(0,out*(1-m))],
+  ["2割特例（売上税額の20%）",out*0.2]
+ ];
+ const min=Math.min(...rows.map(r=>r[1]));
+ $("res").tBodies[0].innerHTML=rows.map(r=>`<tr class="${r[1]===min?"best":""}"><td>${r[0]}</td><td>${yen(r[1])}</td></tr>`).join("");
+ $("nonInvOut").textContent=non?`経過措置による控除できる税額（概算）：${yen(nonTax)}円`:"";
+}
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",calc));calc();
+</script>
+</body>
+</html>
