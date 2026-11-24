@@ -2,4 +2,4 @@
 
 | # | プロダクト | 種別 | 状態 | 収益導線 |
 |---|---|---|---|---|
-| 01 | インボイス消費税シミュレーター (`products/01-invoice-tax-calc`) | 無料Webツール | 公開済（Workers）。FAQ/構造化データ/sitemap追加でSEO強化 | 未設定（AdSense/アフィリ待ち） |
+| 01 | インボイス消費税シミュレーター (`products/01-invoice-tax-calc`) | 無料Webツール | 公開済（Workers）。SEO強化済＋第2ページ `exempt-cost.html`（免税事業者への支払で取引先が負担する消費税）追加 | 未設定（AdSense/アフィリ待ち） |

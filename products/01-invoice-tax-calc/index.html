@@ -45,7 +45,7 @@ table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #
 <strong>免税事業者からの仕入の経過措置</strong>（本則課税のみ）<br>
 インボイスのない仕入のうち、税込金額を入力：
 <input id="nonInv" type="number" min="0" inputmode="numeric" value="0">
-<select id="rate"><option value="0.8">2026/9/30まで：80%控除</option><option value="0.7" selected>2026/10/1〜2029/9/30：70%控除</option></select>
+<select id="rate"><option value="0.8">2026/9/30まで：80%控除</option><option value="0.5" selected>2026/10/1〜2029/9/30：50%控除</option></select>
 <div id="nonInvOut" class="note"></div>
 </div>
 <p class="note">※ 売上・仕入とも標準税率10%の課税取引として概算します（軽減税率・端数処理・地方消費税の按分は考慮しません。消費税7.8%＋地方消費税2.2%の合計で表示）。<br>
@@ -60,8 +60,9 @@ table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #
 <h3>本則課税が有利になるのは？</h3>
 <p>実際に支払った消費税（課税仕入）が売上税額の80%を超える場合など、経費の多い年です。上の表で自分の数字を入れて比較してください。</p>
 <h3>免税事業者からの仕入はどうなる？</h3>
-<p>インボイスのない仕入は、本則課税で経過措置により一定割合（2026年9月30日まで80%、その後2029年9月30日まで70%）を控除できます。上の入力欄で概算できます。</p>
+<p>インボイスのない仕入は、本則課税で経過措置により一定割合（2026年9月30日まで80%、2026年10月1日から2029年9月30日まで50%）を控除できます。上の入力欄で概算できます。</p>
 </section>
+<p><a href="exempt-cost.html">取引先から「インボイス登録しない」と言われたら？免税事業者との取引で取引先が負担する消費税を計算 →</a></p>
 <p class="note">制度の詳細は国税庁の公表資料をご確認ください。個別の判断は税理士にご相談ください。</p>
 <script>
 const $=id=>document.getElementById(id),yen=n=>Math.floor(n).toLocaleString("ja-JP");
