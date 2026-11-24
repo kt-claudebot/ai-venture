@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ふるさと納税の控除上限額シミュレーター（個人事業主・フリーランス向け目安）【無料】</title>
+<meta name="description" content="住民税の課税所得と所得税率からふるさと納税の寄附上限額の目安を計算。自己負担2,000円で収まる範囲の目安を確認できます。入力は送信されません。">
+<link rel="canonical" href="https://invoice.tascube.win/furusato-nozei.html">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:10px 0}input,select{font-size:1rem;padding:6px;margin-left:6px}
+.note{font-size:.85rem;color:#555}#out{font-weight:700;padding:10px;border:1px solid #ccc;border-radius:8px;margin:16px 0;line-height:1.9}
+</style>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"ふるさと納税の上限額はどう決まりますか？","acceptedAnswer":{"@type":"Answer","text":"住民税の所得割額と所得税の税率で決まります。目安は「住民税所得割額×20%÷(90%−所得税率×1.021)＋2,000円」です。"}},
+{"@type":"Question","name":"個人事業主は上限額が変わりますか？","acceptedAnswer":{"@type":"Answer","text":"事業所得は年によって変動するため、年末に近い時点の見込み所得で試算するのが安全です。青色申告特別控除などを引いた後の所得で計算します。"}}
+]}</script>
+</head>
+<body>
+<p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
+<h1>ふるさと納税 控除上限額シミュレーター</h1>
+<p>住民税の課税所得（見込み）と所得税率から、自己負担2,000円で済む寄附額の上限の目安を計算します。</p>
+<label>住民税の課税所得（所得－各種控除後）<input id="t" type="number" min="0" value="3000000" step="100000"> 円</label>
+<label>所得税の税率
+<select id="rate"><option value="5">5%</option><option value="10">10%</option><option value="20" selected>20%</option><option value="23">23%</option><option value="33">33%</option></select></label>
+<div id="out"></div>
+<p class="note">※ 住民税所得割は課税所得×10%で概算（調整控除・住宅ローン控除等は未考慮）。復興特別所得税を含めた簡易式による目安で、実際の上限は各サイトのシミュレーターや源泉徴収票・納税通知書で確認してください。ワンストップ特例は確定申告をする事業者は使えず、確定申告で寄附金控除の申告が必要です。税務アドバイスではありません。入力値は送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>個人事業主もふるさと納税できますか？</h3>
+<p>できます。ただし確定申告をするため、ワンストップ特例は使えず、寄附金控除として申告します。<a href="blue-return.html">青色申告特別控除</a>を反映した所得で試算しましょう。</p>
+<h3>上限を超えるとどうなりますか？</h3>
+<p>超えた分は控除されず、全額自己負担になります。控除の対象外となる点に注意してください。<a href="ideco-kyosai.html">小規模企業共済・iDeCo</a>も所得控除に影響します。</p>
+</section>
+<nav data-related style="margin-top:2rem"><h2 style="font-size:1rem">関連ツール</h2><ul><li><a href="./">消費税シミュレーター（2割特例・簡易・本則）</a></li><li><a href="exempt-cost.html">免税事業者のままでいた場合のコスト</a></li><li><a href="register-or-not.html">登録した場合の納税額比較</a></li><li><a href="after-2wari.html">2割特例終了後の簡易vs本則</a></li><li><a href="startup-checklist.html">個人事業の開業準備チェックリスト</a></li><li><a href="withholding.html">報酬の源泉徴収税額計算</a></li><li><a href="domain-expense.html">独自ドメイン・サーバー代の経費計算</a></li><li><a href="kaji-anbun.html">家事按分の経費額計算</a></li><li><a href="shogaku-shokyaku.html">パソコン・備品の減価償却／一括経費の計算</a></li><li><a href="blue-return.html">青色申告特別控除の節税額</a></li><li><a href="ideco-kyosai.html">小規模企業共済・iDeCoの節税額計算</a></li><li><a href="iryohi-koujo.html">医療費控除の還付額計算</a></li></ul></nav>
+<section class="note" style="margin-top:2rem;padding:1rem;border:1px solid #ddd;border-radius:8px">
+<h2 style="font-size:1rem">開業・法人化の準備：独自ドメインメールと公式サイト</h2>
+<p>インボイス登録に合わせて、請求書の発行元として信頼される独自ドメインのメール・公式サイトを用意する方も多いです。適格請求書・領収書の発行にも対応したレンタルサーバーの一例です。</p>
+<p>【PR・広告】<A HREF="https://px.a8.net/svt/ejp?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" rel="nofollow">おすすめレンタルサーバー 『iCLUSTA+ byGMO』の詳しくはこちら</A><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" alt=""></p>
+</section>
+<script>
+const $=id=>document.getElementById(id),f=n=>Math.round(n).toLocaleString("ja-JP")+"円",v=id=>Math.max(0,+$(id).value||0);
+function calc(){const j=v("t")*0.10,r=+$("rate").value/100,lim=j*0.2/(0.9-r*1.021)+2000;
+$("out").innerHTML="住民税所得割額（概算）: "+f(j)+"<br>寄附の上限額の目安: "+f(lim)+"<br>自己負担額: 2,000円";}
+["t","rate"].forEach(x=>$(x).addEventListener("input",calc));calc();
+</script>
+</body>
+</html>
