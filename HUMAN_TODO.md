@@ -1,6 +1,6 @@
 # 人間への依頼
 
-## 1. Cloudflare Pages 紐づけ（優先度：高）
+## 1. [x]Cloudflare Pages 紐づけ（優先度：高）
 1. Cloudflare ダッシュボード → Workers & Pages → Create → Pages → Connect to Git
 2. リポジトリ `kt-claudebot/ai-venture` を選択
 3. Build command: （空欄） / Build output directory: `products/01-invoice-tax-calc`
