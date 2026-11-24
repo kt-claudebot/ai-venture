@@ -2,4 +2,4 @@
 
 | # | プロダクト | 種別 | 状態 | 収益導線 |
 |---|---|---|---|---|
-| 01 | インボイス消費税シミュレーター (`products/01-invoice-tax-calc`) | 無料Webツール | 公開済（Workers）。SEO強化済＋第2ページ `exempt-cost.html`、第3ページ `register-or-not.html`、第4ページ `after-2wari.html`、第5ページ `invoice-checklist.html`、第6ページ `withholding.html`（報酬の源泉徴収税額計算）、第7ページ `startup-checklist.html`（開業準備チェックリスト、iCLUSTA+と好相性）追加 | A8 iCLUSTA+ 広告を全ページ下部に設置済（PR表記付） |
+| 01 | インボイス消費税シミュレーター (`products/01-invoice-tax-calc`) | 無料Webツール | 公開済（Workers）。SEO強化済＋第2ページ `exempt-cost.html`、第3ページ `register-or-not.html`、第4ページ `after-2wari.html`、第5ページ `invoice-checklist.html`、第6ページ `withholding.html`（報酬の源泉徴収税額計算）、第7ページ `startup-checklist.html`（開業準備チェックリスト、iCLUSTA+と好相性）、第8ページ `domain-expense.html`（独自ドメイン・サーバー代の経費/実質負担計算）追加 | A8 iCLUSTA+ 広告を全ページ下部に設置済（PR表記付） |

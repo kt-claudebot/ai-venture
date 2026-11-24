@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独自ドメイン・サーバー代は経費になる？実質負担額の計算【無料】</title>
+<meta name="description" content="独自ドメイン・レンタルサーバー・事業用メールの費用を経費にした場合の、所得税・住民税の軽減額と実質負担額を計算。家事按分にも対応。入力は送信されません。">
+<link rel="canonical" href="https://invoice.tascube.win/domain-expense.html">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:10px 0}input,select{font-size:1rem;padding:6px;margin-left:6px}
+.note{font-size:.85rem;color:#555}#out{font-weight:700;padding:10px;border:1px solid #ccc;border-radius:8px;margin:16px 0;line-height:1.9}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"独自ドメインやレンタルサーバー代は経費にできますか？","acceptedAnswer":{"@type":"Answer","text":"事業のために使うホームページ・メールの維持費であれば、通信費や支払手数料などとして必要経費にできるのが一般的です。私用と兼ねる場合は事業で使う割合で按分します。"}},
+{"@type":"Question","name":"経費にすると税金はいくら減りますか？","acceptedAnswer":{"@type":"Answer","text":"経費にした金額に、所得税率と住民税率（一律10%）を掛けた額がおおよその軽減額です。ただし課税所得がある場合に限ります。"}}
+]}</script>
+</head>
+<body>
+<p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
+<h1>独自ドメイン・サーバー代の経費計算</h1>
+<p>年間の費用と事業で使う割合を入力すると、経費にした場合のおおよその税の軽減額と実質負担額を計算します。</p>
+<label>年間費用（ドメイン＋サーバー等・税込）<input id="cost" type="number" min="0" value="12000" step="100"> 円</label>
+<label>事業で使う割合<input id="ratio" type="number" min="0" max="100" value="100"> %</label>
+<label>所得税の税率（課税所得に応じて）
+<select id="rate"><option value="5">5%（〜195万円）</option><option value="10" selected>10%（〜330万円）</option><option value="20">20%（〜695万円）</option><option value="23">23%（〜900万円）</option><option value="33">33%（〜1,800万円）</option></select></label>
+<div id="out"></div>
+<p class="note">※ 復興特別所得税（所得税額×2.1%）は簡便のため加味していません。住民税は一律10%で概算。課税所得が0円以下の場合は軽減されません。実際の金額は異なることがあります。本ページは一般的な情報提供で、税務アドバイスではありません。入力値は送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>独自ドメイン・サーバー代は経費になりますか？</h3>
+<p>事業のための公式サイトや事業用メールの維持費であれば、通信費などとして経費にできるのが一般的です。私用と兼ねる場合は按分が必要です。</p>
+<h3>インボイス登録しているサーバー会社の請求書は必要？</h3>
+<p>課税事業者が仕入税額控除を受けるには、原則として適格請求書（インボイス）の保存が必要です。簡易課税・2割特例の場合は仕入税額の計算に使いませんが、帳簿・領収書は保存しましょう。</p>
+</section>
+<nav data-related style="margin-top:2rem"><h2 style="font-size:1rem">関連ツール</h2><ul><li><a href="./">消費税シミュレーター（2割特例・簡易・本則）</a></li><li><a href="exempt-cost.html">免税事業者のままでいた場合のコスト</a></li><li><a href="register-or-not.html">登録した場合の納税額比較</a></li><li><a href="after-2wari.html">2割特例終了後の簡易vs本則</a></li><li><a href="startup-checklist.html">個人事業の開業準備チェックリスト</a></li><li><a href="withholding.html">報酬の源泉徴収税額計算</a></li><li><a href="domain-expense.html">独自ドメイン・サーバー代の経費計算</a></li></ul></nav>
+<section class="note" style="margin-top:2rem;padding:1rem;border:1px solid #ddd;border-radius:8px">
+<h2 style="font-size:1rem">開業・法人化の準備：独自ドメインメールと公式サイト</h2>
+<p>インボイス登録に合わせて、請求書の発行元として信頼される独自ドメインのメール・公式サイトを用意する方も多いです。適格請求書・領収書の発行にも対応したレンタルサーバーの一例です。</p>
+<p>【PR・広告】<A HREF="https://px.a8.net/svt/ejp?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" rel="nofollow">おすすめレンタルサーバー 『iCLUSTA+ byGMO』の詳しくはこちら</A><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" alt=""></p>
+</section>
+<script>
+const $=id=>document.getElementById(id),f=n=>Math.round(n).toLocaleString("ja-JP")+"円";
+function calc(){const c=Math.max(0,+$("cost").value||0),r=Math.min(100,Math.max(0,+$("ratio").value||0))/100,t=+$("rate").value/100;
+const e=c*r,save=e*(t+0.10);
+$("out").innerHTML="経費にできる額: "+f(e)+"<br>税の軽減額（目安）: "+f(save)+"<br>実質負担額（目安）: "+f(c-save)+"（月あたり "+f((c-save)/12)+"）";}
+["cost","ratio","rate"].forEach(i=>$(i).addEventListener("input",calc));calc();
+</script>
+</body>
+</html>
