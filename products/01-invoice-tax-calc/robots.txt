@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ai-venture.k1mutomo-dev.workers.dev/sitemap.xml

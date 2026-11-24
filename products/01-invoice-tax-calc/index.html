@@ -13,6 +13,16 @@ table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #
 .best{background:#e6f7e6;font-weight:700}.note{font-size:.85rem;color:#555}
 .box{background:#f5f5f5;padding:12px;border-radius:8px;margin:16px 0}
 </style>
+<link rel="canonical" href="https://ai-venture.k1mutomo-dev.workers.dev/">
+<meta property="og:title" content="インボイス 消費税 納税額シミュレーター（2割特例・簡易課税・本則課税）">
+<meta property="og:description" content="課税売上と仕入を入力するだけで、3つの計算方式の納税額を無料で比較。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-venture.k1mutomo-dev.workers.dev/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"2割特例とは何ですか？","acceptedAnswer":{"@type":"Answer","text":"インボイス発行事業者になった免税事業者が、売上税額の20%を納税額とできる負担軽減措置です。個人事業主は2026年分の申告までが対象です。"}},
+{"@type":"Question","name":"2割特例と簡易課税はどちらが有利ですか？","acceptedAnswer":{"@type":"Answer","text":"簡易課税のみなし仕入率が80%を超える第1種・第2種では簡易課税が有利になる場合があります。それ以外は2割特例のほうが納税額が小さくなるのが一般的です。"}},
+{"@type":"Question","name":"本則課税が有利になるのはどんな場合ですか？","acceptedAnswer":{"@type":"Answer","text":"課税仕入（経費）が大きく、実際の仕入税額が売上税額の80%を超える場合などです。設備投資の多い年は有利になりやすくなります。"}}
+]}</script>
 </head>
 <body>
 <h1>インボイス 消費税 納税額シミュレーター</h1>
@@ -41,6 +51,18 @@ table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #
 <p class="note">※ 売上・仕入とも標準税率10%の課税取引として概算します（軽減税率・端数処理・地方消費税の按分は考慮しません。消費税7.8%＋地方消費税2.2%の合計で表示）。<br>
 ※ 2割特例は、インボイス発行事業者となった免税事業者が対象で、個人事業主は2026年（令和8年）分の申告までの適用です。課税期間や適用可否は必ず国税庁の最新情報・税理士にご確認ください。<br>
 ※ 本ツールは参考用の概算であり、税務アドバイスではありません。入力値はお使いのブラウザ内でのみ処理され、送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>2割特例とは？</h3>
+<p>インボイス発行事業者になった元・免税事業者が、売上にかかる消費税額の20%だけを納税すればよい制度です。事前の届出は不要で、確定申告時に選択できます。個人事業主は2026年分の申告までが対象です。</p>
+<h3>2割特例と簡易課税、どちらが得？</h3>
+<p>簡易課税の納税額は「売上税額×(1−みなし仕入率)」です。みなし仕入率が80%を超える第1種（90%）では簡易課税のほうが小さくなり、第2種（80%）は2割特例と同額です。第3〜6種は2割特例が有利です。</p>
+<h3>本則課税が有利になるのは？</h3>
+<p>実際に支払った消費税（課税仕入）が売上税額の80%を超える場合など、経費の多い年です。上の表で自分の数字を入れて比較してください。</p>
+<h3>免税事業者からの仕入はどうなる？</h3>
+<p>インボイスのない仕入は、本則課税で経過措置により一定割合（2026年9月30日まで80%、その後2029年9月30日まで70%）を控除できます。上の入力欄で概算できます。</p>
+</section>
+<p class="note">制度の詳細は国税庁の公表資料をご確認ください。個別の判断は税理士にご相談ください。</p>
 <script>
 const $=id=>document.getElementById(id),yen=n=>Math.floor(n).toLocaleString("ja-JP");
 function calc(){
