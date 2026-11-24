@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>報酬の源泉徴収税額計算（インボイス対応・消費税区分あり）｜フリーランス向け無料ツール</title>
+<meta name="description" content="原稿料・デザイン料・講演料などの報酬から差し引く源泉徴収税額（10.21%／20.42%）を計算。消費税を区分した請求書の場合の税抜基準にも対応。入力値は送信されません。">
+<link rel="canonical" href="https://invoice.tascube.win/withholding.html">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:12px 0 4px;font-weight:600}
+input[type=number]{width:100%;padding:10px;font-size:1rem;box-sizing:border-box}
+.chk{font-weight:400;display:flex;gap:8px;align-items:flex-start;margin:8px 0}
+.note{font-size:.85rem;color:#555}
+#res{padding:12px;border:1px solid #ccc;border-radius:8px;margin:16px 0}
+#res b{font-size:1.2rem}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"報酬の源泉徴収税率は？","acceptedAnswer":{"@type":"Answer","text":"原稿料・デザイン料・講演料などの報酬は、同一人に対する1回の支払金額が100万円以下の部分は10.21%（復興特別所得税を含む）、100万円を超える部分は20.42%です。"}},
+{"@type":"Question","name":"消費税は源泉徴収の対象に含まれますか？","acceptedAnswer":{"@type":"Answer","text":"請求書などで報酬額と消費税額が明確に区分されている場合は、税抜の報酬額を基に源泉徴収税額を計算できます。区分されていない場合は税込額が対象です。"}}
+]}</script>
+</head>
+<body>
+<p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
+<h1>報酬の源泉徴収税額計算</h1>
+<p>デザイン料・原稿料・講演料などの報酬を支払う（または受け取る）際の源泉徴収税額と、差引支払額を計算します。</p>
+<label for="amt">請求金額（円）</label>
+<input id="amt" type="number" min="0" step="1" inputmode="numeric" value="100000">
+<label class="chk"><input id="incl" type="checkbox"> 入力金額は消費税込み</label>
+<label for="rate">消費税率</label>
+<select id="rate"><option value="10">10%</option><option value="8">8%</option></select>
+<label class="chk"><input id="sep" type="checkbox" checked> 請求書で報酬額と消費税額を区分している（税抜額が源泉徴収の対象）</label>
+<div id="res" aria-live="polite"></div>
+<p class="note">※ 計算式：対象額が100万円以下＝対象額×10.21%、100万円超＝(対象額−100万円)×20.42%＋102,100円（1円未満切り捨て）。弁護士・税理士等の報酬や司法書士報酬など一部の区分は別計算（10.21%または別の控除額）となる場合があります。本ツールは参考用で、税務アドバイスではありません。入力値は送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>消費税は源泉徴収の対象になりますか？</h3>
+<p>請求書で報酬額と消費税額が明確に区分されていれば、税抜の報酬額に対して源泉徴収できます。適格請求書（インボイス）では税率ごとの消費税額を記載するため、区分は通常満たされます。</p>
+<h3>源泉徴収した分はどうなりますか？</h3>
+<p>支払者が国に納付し、受け取った側は確定申告で納めた税額として精算します。</p>
+<p><a href="invoice-checklist.html">適格請求書の記載事項チェックリストはこちら →</a></p>
+</section>
+<section class="note" style="margin-top:2rem;padding:1rem;border:1px solid #ddd;border-radius:8px">
+<h2 style="font-size:1rem">開業・法人化の準備：独自ドメインメールと公式サイト</h2>
+<p>請求書の発行元として信頼される独自ドメインのメール・公式サイトを用意する方も多いです。適格請求書・領収書の発行にも対応したレンタルサーバーの一例です。</p>
+<p>【PR・広告】<A HREF="https://px.a8.net/svt/ejp?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" rel="nofollow">おすすめレンタルサーバー 『iCLUSTA+ byGMO』の詳しくはこちら</A><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" alt=""></p>
+</section>
+<script>
+const $=id=>document.getElementById(id),f=n=>n.toLocaleString("ja-JP")+"円";
+function calc(a,incl,r,sep){
+ const tax=incl?Math.floor(a*r/(100+r)):Math.floor(a*r/100);
+ const net=incl?a-tax:a,gross=net+tax;
+ const base=sep?net:gross;
+ const w=base<=1000000?Math.floor(base*0.1021):Math.floor((base-1000000)*0.2042)+102100;
+ return{tax,net,gross,base,w,pay:gross-w};
+}
+function upd(){
+ const a=Math.max(0,Math.floor(+$("amt").value||0)),r=+$("rate").value;
+ const x=calc(a,$("incl").checked,r,$("sep").checked);
+ $("res").innerHTML="報酬（税抜）："+f(x.net)+"／消費税："+f(x.tax)+"／請求総額："+f(x.gross)+"<br>源泉徴収の対象額："+f(x.base)+"<br>源泉徴収税額：<b>"+f(x.w)+"</b><br>差引支払額：<b>"+f(x.pay)+"</b>";
+}
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",upd));upd();
+</script>
+</body>
+</html>
