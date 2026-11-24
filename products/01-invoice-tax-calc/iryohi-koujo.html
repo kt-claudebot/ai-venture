@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>医療費控除の還付額シミュレーター（10万円超・所得5%の足切り対応）【無料】</title>
+<meta name="description" content="支払った医療費と所得から医療費控除額と還付・節税額の目安を計算。保険金等の補填額、10万円または所得5%の足切りに対応。入力は送信されません。">
+<link rel="canonical" href="https://invoice.tascube.win/iryohi-koujo.html">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:10px 0}input,select{font-size:1rem;padding:6px;margin-left:6px}
+.note{font-size:.85rem;color:#555}#out{font-weight:700;padding:10px;border:1px solid #ccc;border-radius:8px;margin:16px 0;line-height:1.9}
+</style>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"医療費控除はいくらから受けられますか？","acceptedAnswer":{"@type":"Answer","text":"1年間に支払った医療費から保険金などの補填額を引いた金額が、10万円（総所得金額等が200万円未満の場合はその5%）を超えた場合に対象となります。控除額の上限は200万円です。"}},
+{"@type":"Question","name":"医療費控除は確定申告が必要ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。会社員でも自分で確定申告をする必要があります。領収書の代わりに医療費控除の明細書の添付が必要です（領収書は5年間保管）。"}}
+]}</script>
+</head>
+<body>
+<p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
+<h1>医療費控除 還付額シミュレーター</h1>
+<p>年間の医療費と所得を入れると、医療費控除額と所得税・住民税の節税（還付）額の目安を計算します。</p>
+<label>1年間に支払った医療費の合計<input id="m" type="number" min="0" value="250000" step="10000"> 円</label>
+<label>保険金・高額療養費などで補填された額<input id="h" type="number" min="0" value="0" step="10000"> 円</label>
+<label>総所得金額等（事業所得なら所得金額）<input id="i" type="number" min="0" value="4000000" step="100000"> 円</label>
+<label>所得税の税率
+<select id="rate"><option value="5">5%</option><option value="10">10%</option><option value="20" selected>20%</option><option value="23">23%</option><option value="33">33%</option></select></label>
+<div id="out"></div>
+<p class="note">※ 住民税は一律10%で概算。復興特別所得税は含みません。セルフメディケーション税制との選択適用は考慮していません。本ページは一般的な情報提供で、税務アドバイスではありません。入力値は送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>医療費控除はいくらから？</h3>
+<p>支払った医療費から補填額を引いた金額が、10万円（総所得金額等が200万円未満なら所得の5%）を超えると対象です。上限は200万円です。</p>
+<h3>申請に必要なものは？</h3>
+<p>確定申告書と医療費控除の明細書が必要です。領収書は5年間保管します。事業の経費は<a href="kaji-anbun.html">家事按分の計算ページ</a>もどうぞ。</p>
+</section>
+<nav data-related style="margin-top:2rem"><h2 style="font-size:1rem">関連ツール</h2><ul><li><a href="./">消費税シミュレーター（2割特例・簡易・本則）</a></li><li><a href="exempt-cost.html">免税事業者のままでいた場合のコスト</a></li><li><a href="register-or-not.html">登録した場合の納税額比較</a></li><li><a href="after-2wari.html">2割特例終了後の簡易vs本則</a></li><li><a href="startup-checklist.html">個人事業の開業準備チェックリスト</a></li><li><a href="withholding.html">報酬の源泉徴収税額計算</a></li><li><a href="domain-expense.html">独自ドメイン・サーバー代の経費計算</a></li><li><a href="kaji-anbun.html">家事按分の経費額計算</a></li><li><a href="shogaku-shokyaku.html">パソコン・備品の減価償却／一括経費の計算</a></li><li><a href="blue-return.html">青色申告特別控除の節税額</a></li><li><a href="ideco-kyosai.html">小規模企業共済・iDeCoの節税額計算</a></li></ul></nav>
+<section class="note" style="margin-top:2rem;padding:1rem;border:1px solid #ddd;border-radius:8px">
+<h2 style="font-size:1rem">開業・法人化の準備：独自ドメインメールと公式サイト</h2>
+<p>インボイス登録に合わせて、請求書の発行元として信頼される独自ドメインのメール・公式サイトを用意する方も多いです。適格請求書・領収書の発行にも対応したレンタルサーバーの一例です。</p>
+<p>【PR・広告】<A HREF="https://px.a8.net/svt/ejp?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" rel="nofollow">おすすめレンタルサーバー 『iCLUSTA+ byGMO』の詳しくはこちら</A><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" alt=""></p>
+</section>
+<script>
+const $=id=>document.getElementById(id),f=n=>Math.round(n).toLocaleString("ja-JP")+"円",v=id=>Math.max(0,+$(id).value||0);
+function calc(){const net=Math.max(0,v("m")-v("h")),th=Math.min(100000,v("i")*0.05),d=Math.min(2000000,Math.max(0,net-th)),r=+$("rate").value/100;
+$("out").innerHTML="補填後の医療費: "+f(net)+"<br>足切り額: "+f(th)+"<br>医療費控除額: "+f(d)+"<br>所得税の軽減額（目安）: "+f(d*r)+"<br>住民税の軽減額（目安）: "+f(d*0.10)+"<br>節税額の合計（目安）: "+f(d*(r+0.10));}
+["m","h","i","rate"].forEach(x=>$(x).addEventListener("input",calc));calc();
+</script>
+</body>
+</html>
