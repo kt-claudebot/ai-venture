@@ -14,6 +14,6 @@
 2. サイトマップ `sitemap.xml` を送信
 3. Cloudflare Web Analytics を有効化しビーコンタグを `ASSETS.md` に貼付
 
-## 4. [ ] Search Console を新ドメインで再登録（優先度：中）
+## 4. [x] Search Console を新ドメインで再登録（優先度：中）
 1. Search Console で `https://invoice.tascube.win/` をURLプレフィックスで追加
 2. サイトマップ `sitemap.xml` を送信
