@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>適格請求書（インボイス）の記載事項チェックリスト｜登録番号の形式チェック付き・無料</title>
+<meta name="description" content="適格請求書に必要な6つの記載事項を1画面でチェック。登録番号（T+13桁）の形式確認もできる無料ツールです。入力内容は送信されません。">
+<link rel="canonical" href="https://invoice.tascube.win/invoice-checklist.html">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:12px 0 4px;font-weight:600}
+input[type=text]{width:100%;padding:10px;font-size:1rem;box-sizing:border-box}
+.chk{font-weight:400;display:flex;gap:8px;align-items:flex-start;margin:8px 0}
+.chk input{margin-top:.45em}
+.note{font-size:.85rem;color:#555}
+#score{font-weight:700;padding:10px;border:1px solid #ccc;border-radius:8px;margin:16px 0}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"適格請求書に必要な記載事項は何ですか？","acceptedAnswer":{"@type":"Answer","text":"①発行事業者の氏名又は名称と登録番号、②取引年月日、③取引内容（軽減税率の対象品目はその旨）、④税率ごとに区分して合計した対価の額と適用税率、⑤税率ごとの消費税額等、⑥交付を受ける事業者の氏名又は名称、の6項目です。"}},
+{"@type":"Question","name":"インボイスの登録番号の形式は？","acceptedAnswer":{"@type":"Answer","text":"法人は「T」+法人番号の13桁、個人事業主などは「T」+13桁の数字で構成されます。国税庁の適格請求書発行事業者公表サイトで登録状況を確認できます。"}}
+]}</script>
+</head>
+<body>
+<p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
+<h1>適格請求書（インボイス）の記載事項チェックリスト</h1>
+<p>請求書を発行する前に、必要な6項目が揃っているか確認しましょう。</p>
+<label for="reg">登録番号（例：T1234567890123）</label>
+<input id="reg" type="text" maxlength="20" autocomplete="off" placeholder="T + 数字13桁">
+<p id="regres" class="note"></p>
+<h2>記載事項</h2>
+<label class="chk"><input type="checkbox" class="c"> ① 発行事業者の氏名又は名称（＋登録番号）</label>
+<label class="chk"><input type="checkbox" class="c"> ② 取引年月日</label>
+<label class="chk"><input type="checkbox" class="c"> ③ 取引内容（軽減税率の対象品目にはその旨）</label>
+<label class="chk"><input type="checkbox" class="c"> ④ 税率ごとに区分して合計した対価の額（税抜または税込）と適用税率</label>
+<label class="chk"><input type="checkbox" class="c"> ⑤ 税率ごとに区分した消費税額等</label>
+<label class="chk"><input type="checkbox" class="c"> ⑥ 書類の交付を受ける事業者の氏名又は名称</label>
+<div id="score"></div>
+<p class="note">※ 不特定多数に交付する小売業・飲食業・タクシー等は⑥の宛名が不要な「簡易インボイス」が認められます。制度の詳細は国税庁の公表資料をご確認ください。本ツールは参考用で、税務アドバイスではありません。入力値は送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>登録番号の形式は？</h3>
+<p>「T」+数字13桁です。登録状況は国税庁の適格請求書発行事業者公表サイトで確認できます。</p>
+<h3>消費税額の端数処理は？</h3>
+<p>税率ごとに請求書1枚につき1回の端数処理を行うのが原則です（明細ごとの端数処理は不可）。</p>
+</section>
+<section class="note" style="margin-top:2rem;padding:1rem;border:1px solid #ddd;border-radius:8px">
+<h2 style="font-size:1rem">開業・法人化の準備：独自ドメインメールと公式サイト</h2>
+<p>インボイス登録に合わせて、請求書の発行元として信頼される独自ドメインのメール・公式サイトを用意する方も多いです。適格請求書・領収書の発行にも対応したレンタルサーバーの一例です。</p>
+<p>【PR・広告】<A HREF="https://px.a8.net/svt/ejp?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" rel="nofollow">おすすめレンタルサーバー 『iCLUSTA+ byGMO』の詳しくはこちら</A><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" alt=""></p>
+</section>
+<script>
+const $=id=>document.getElementById(id),cs=[...document.querySelectorAll(".c")];
+function upd(){
+ const v=$("reg").value.trim();
+ $("regres").textContent=!v?"":/^T\d{13}$/.test(v)?"✔ 形式は正しい（T+13桁）。実在・有効かは国税庁の公表サイトで確認してください。":"✖ 「T」+数字13桁の形式ではありません（半角で入力）。";
+ const n=cs.filter(c=>c.checked).length;
+ $("score").textContent=n===6?"6/6 すべての記載事項が揃っています。":n+"/6 チェック済み。残り"+(6-n)+"項目を確認してください。";
+}
+document.querySelectorAll("input").forEach(e=>e.addEventListener("input",upd));upd();
+</script>
+</body>
+</html>
