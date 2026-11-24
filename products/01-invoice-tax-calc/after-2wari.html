@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2割特例終了後（2027年以降）は簡易課税と本則課税どちらが得？損益分岐の経費率を試算</title>
+<meta name="description" content="2割特例が使えなくなる2027年以降、インボイス登録事業者は簡易課税と本則課税のどちらが有利？年間売上・経費・事業区分から納税額を無料で試算し、損益分岐となる経費率も表示します。">
+<link rel="canonical" href="https://invoice.tascube.win/after-2wari.html">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:12px 0 4px;font-weight:600}
+input,select{width:100%;padding:10px;font-size:1rem;box-sizing:border-box}
+table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #ccc;padding:8px;text-align:right}th:first-child,td:first-child{text-align:left}
+.note{font-size:.85rem;color:#555}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"2割特例が終わったら簡易課税と本則課税のどちらが得ですか？","acceptedAnswer":{"@type":"Answer","text":"課税仕入（経費）の割合が、簡易課税のみなし仕入率より大きければ本則課税、小さければ簡易課税が有利になる目安です。本ページで損益分岐の経費率を試算できます。"}},
+{"@type":"Question","name":"簡易課税を選ぶにはいつまでに届出が必要ですか？","acceptedAnswer":{"@type":"Answer","text":"原則として、適用を受けようとする課税期間の開始前日までに「簡易課税制度選択届出書」を提出する必要があります。詳細は国税庁・税務署または税理士にご確認ください。"}}
+]}</script>
+</head>
+<body>
+<p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
+<h1>2割特例終了後は簡易課税と本則課税どちらが得？</h1>
+<p>個人事業主の2割特例は2026年分の申告まで。2027年分以降の有利な方式を比較します。金額は<strong>税込</strong>で入力してください。</p>
+<label for="s">年間の課税売上（税込・円）</label>
+<input id="s" type="number" min="0" inputmode="numeric" value="6600000">
+<label for="p">年間の課税仕入・経費（税込・円）</label>
+<input id="p" type="number" min="0" inputmode="numeric" value="1650000">
+<label for="k">簡易課税の事業区分（みなし仕入率）</label>
+<select id="k">
+<option value="0.9">第1種 卸売業 90%</option>
+<option value="0.8">第2種 小売業 80%</option>
+<option value="0.7">第3種 製造業等 70%</option>
+<option value="0.6">第4種 その他 60%</option>
+<option value="0.5" selected>第5種 サービス業等 50%</option>
+<option value="0.4">第6種 不動産業 40%</option>
+</select>
+<table id="res"><tbody></tbody></table>
+<p class="note">※ 標準税率10%の課税取引として概算（軽減税率・端数処理・固定資産の取得等は考慮しません）。簡易課税は事前の届出が必要で、原則2年間継続適用です。本ツールは参考用の概算で、税務アドバイスではありません。入力値は送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>簡易課税と本則課税の分かれ目は？</h3>
+<p>実際の課税仕入の割合（経費率）が、みなし仕入率（サービス業等なら50%）を上回れば本則課税、下回れば簡易課税が有利になる目安です。</p>
+<h3>簡易課税はいつまでに届出が必要？</h3>
+<p>原則、適用を受けたい課税期間の開始前日までに届出書の提出が必要です。</p>
+</section>
+<p class="note">制度の詳細は国税庁の公表資料をご確認ください。</p>
+<section class="note" style="margin-top:2rem;padding:1rem;border:1px solid #ddd;border-radius:8px">
+<h2 style="font-size:1rem">開業・法人化の準備：独自ドメインメールと公式サイト</h2>
+<p>インボイス登録に合わせて、請求書の発行元として信頼される独自ドメインのメール・公式サイトを用意する方も多いです。適格請求書・領収書の発行にも対応したレンタルサーバーの一例です。</p>
+<p>【PR・広告】<A HREF="https://px.a8.net/svt/ejp?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" rel="nofollow">おすすめレンタルサーバー 『iCLUSTA+ byGMO』の詳しくはこちら</A><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" alt=""></p>
+</section>
+<script>
+const $=id=>document.getElementById(id),yen=n=>Math.floor(n+1e-6).toLocaleString("ja-JP")+"円";
+function calc(){
+ const s=+$("s").value||0,p=+$("p").value||0,k=+$("k").value,out=s/1.1*0.1;
+ const b=out*(1-k),c=Math.max(0,out-p/1.1*0.1),be=s*k;
+ const win=b<c?"簡易課税が有利":b>c?"本則課税が有利":"同額";
+ const rows=[["売上に含まれる消費税額",yen(out)],["① 簡易課税の納税額",yen(b)],["② 本則課税の納税額",yen(c)],["有利な方式",win+"（差額 "+yen(Math.abs(b-c))+"）"],["損益分岐の経費（税込）",yen(be)+"（売上の"+Math.round(k*100)+"%）"]];
+ $("res").tBodies[0].innerHTML=rows.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join("");
+}
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",calc));calc();
+</script>
+</body>
+</html>
