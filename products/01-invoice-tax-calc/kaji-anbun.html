@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>家事按分の計算（家賃・光熱費・通信費）経費にできる金額【無料】</title>
+<meta name="description" content="自宅兼事務所の家賃・光熱費・インターネット・スマホ代を、事業で使う割合（面積・時間）で按分して経費にできる金額を計算。節税額の目安も表示。入力は送信されません。">
+<link rel="canonical" href="https://invoice.tascube.win/kaji-anbun.html">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:10px 0}input,select{font-size:1rem;padding:6px;margin-left:6px}
+.note{font-size:.85rem;color:#555}#out{font-weight:700;padding:10px;border:1px solid #ccc;border-radius:8px;margin:16px 0;line-height:1.9}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"家事按分とは何ですか？","acceptedAnswer":{"@type":"Answer","text":"自宅の家賃や光熱費、通信費など、事業と私生活の両方で使う支出のうち、事業で使った割合の部分だけを経費にする考え方です。割合は床面積や使用時間など合理的な基準で決め、根拠を説明できるようにしておきます。"}},
+{"@type":"Question","name":"家事按分の割合は何%まで認められますか？","acceptedAnswer":{"@type":"Answer","text":"法律上の一律の上限はなく、実態に即した合理的な根拠が必要です。たとえば事務所専用の部屋の面積割合や、仕事で使う時間の割合などで算出します。"}}
+]}</script>
+</head>
+<body>
+<p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
+<h1>家事按分シミュレーター（自宅兼事務所）</h1>
+<p>月額の支出と事業使用割合を入れると、年間で経費にできる金額と節税額の目安を計算します。</p>
+<label>家賃（月額）<input id="rent" type="number" min="0" value="80000" step="1000"> 円</label>
+<label>電気・ガス・水道（月額）<input id="util" type="number" min="0" value="15000" step="500"> 円</label>
+<label>インターネット・スマホ等の通信費（月額）<input id="net" type="number" min="0" value="12000" step="500"> 円</label>
+<label>事務所専用の面積割合（家賃・光熱費に適用）<input id="areaPct" type="number" min="0" max="100" value="25"> %</label>
+<label>通信費の事業使用割合<input id="netPct" type="number" min="0" max="100" value="60"> %</label>
+<label>所得税の税率
+<select id="rate"><option value="5">5%</option><option value="10" selected>10%</option><option value="20">20%</option><option value="23">23%</option><option value="33">33%</option></select></label>
+<div id="out"></div>
+<p class="note">※ 住民税は一律10%で概算。持ち家の場合は家賃でなく減価償却費・固定資産税等が対象です。事業割合の根拠（間取り図・使用実態）は保管してください。本ページは一般的な情報提供で、税務アドバイスではありません。入力値は送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>家事按分とは？</h3>
+<p>事業と私生活の両方で使う支出のうち、事業分だけを経費にする考え方です。床面積や使用時間など合理的な基準で割合を決めます。</p>
+<h3>割合に上限はありますか？</h3>
+<p>一律の上限はありませんが、実態に即した根拠が必要です。過大な割合は否認されるおそれがあります。経費にした独自ドメイン・サーバー代は<a href="domain-expense.html">こちらの計算ページ</a>もご利用ください。</p>
+</section>
+<nav data-related style="margin-top:2rem"><h2 style="font-size:1rem">関連ツール</h2><ul><li><a href="./">消費税シミュレーター（2割特例・簡易・本則）</a></li><li><a href="exempt-cost.html">免税事業者のままでいた場合のコスト</a></li><li><a href="register-or-not.html">登録した場合の納税額比較</a></li><li><a href="after-2wari.html">2割特例終了後の簡易vs本則</a></li><li><a href="startup-checklist.html">個人事業の開業準備チェックリスト</a></li><li><a href="withholding.html">報酬の源泉徴収税額計算</a></li><li><a href="domain-expense.html">独自ドメイン・サーバー代の経費計算</a></li></ul></nav>
+<section class="note" style="margin-top:2rem;padding:1rem;border:1px solid #ddd;border-radius:8px">
+<h2 style="font-size:1rem">開業・法人化の準備：独自ドメインメールと公式サイト</h2>
+<p>インボイス登録に合わせて、請求書の発行元として信頼される独自ドメインのメール・公式サイトを用意する方も多いです。適格請求書・領収書の発行にも対応したレンタルサーバーの一例です。</p>
+<p>【PR・広告】<A HREF="https://px.a8.net/svt/ejp?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" rel="nofollow">おすすめレンタルサーバー 『iCLUSTA+ byGMO』の詳しくはこちら</A><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" alt=""></p>
+</section>
+<script>
+const $=id=>document.getElementById(id),f=n=>Math.round(n).toLocaleString("ja-JP")+"円",p=id=>Math.min(100,Math.max(0,+$(id).value||0))/100,v=id=>Math.max(0,+$(id).value||0);
+function calc(){const a=p("areaPct"),n=p("netPct"),h=(v("rent")+v("util"))*12*a,c=v("net")*12*n,t=h+c,s=t*(+$("rate").value/100+0.10);
+$("out").innerHTML="家賃・光熱費の経費算入額（年）: "+f(h)+"<br>通信費の経費算入額（年）: "+f(c)+"<br>経費にできる合計（年）: "+f(t)+"<br>節税額の目安（年）: "+f(s);}
+["rent","util","net","areaPct","netPct","rate"].forEach(x=>$(x).addEventListener("input",calc));calc();
+</script>
+</body>
+</html>
