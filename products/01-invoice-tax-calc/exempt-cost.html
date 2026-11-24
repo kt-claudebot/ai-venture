@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>インボイス未登録（免税事業者）への発注で取引先が負担する消費税を計算｜経過措置80%・50%対応</title>
+<meta name="description" content="インボイス登録していない免税事業者に支払うと、発注側が仕入税額控除できず負担する消費税はいくら？経過措置（80%→50%）を反映して年間額を無料で試算。値引き交渉・登録判断の目安に。">
+<link rel="canonical" href="https://ai-venture.k1mutomo-dev.workers.dev/exempt-cost.html">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:12px 0 4px;font-weight:600}
+input,select{width:100%;padding:10px;font-size:1rem;box-sizing:border-box}
+table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #ccc;padding:8px;text-align:right}th:first-child,td:first-child{text-align:left}
+.note{font-size:.85rem;color:#555}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"インボイス未登録の事業者に発注すると、発注側はどう困りますか？","acceptedAnswer":{"@type":"Answer","text":"適格請求書がないと仕入税額控除ができず、支払った消費税分を負担することになります。ただし経過措置で2026年9月30日までは80%、2029年9月30日までは50%を控除できます。"}},
+{"@type":"Question","name":"免税事業者への経過措置はいつまでですか？","acceptedAnswer":{"@type":"Answer","text":"2023年10月1日から2026年9月30日までは消費税相当額の80%、2026年10月1日から2029年9月30日までは50%を控除できます。2029年10月1日以降は控除できません。"}}
+]}</script>
+</head>
+<body>
+<p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
+<h1>免税事業者（インボイス未登録）への支払いで取引先が負担する消費税</h1>
+<p>フリーランスが登録の要否を考えるとき、または発注側が値引き・単価交渉を検討するときの目安になります。金額は<strong>税込</strong>で入力してください。</p>
+<label for="amt">年間の支払総額（税込・円）</label>
+<input id="amt" type="number" min="0" inputmode="numeric" value="3300000">
+<label for="rate">適用時期</label>
+<select id="rate">
+<option value="0.8">〜2026/9/30：80%控除</option>
+<option value="0.5" selected>2026/10/1〜2029/9/30：50%控除</option>
+<option value="0">2029/10/1〜：控除なし</option>
+</select>
+<table id="res"><tbody></tbody></table>
+<p class="note">※ 標準税率10%の課税取引として概算（軽減税率・端数処理は考慮しません）。取引先が簡易課税・免税の場合は負担が生じないことがあります。本ツールは参考用の概算で、税務アドバイスではありません。入力値は送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>インボイス未登録の事業者に発注すると、発注側はどう困る？</h3>
+<p>適格請求書がないと仕入税額控除ができず、支払った消費税分が実質コストになります。経過措置で一部は控除できます。</p>
+<h3>経過措置はいつまで？</h3>
+<p>2026年9月30日までは80%、2026年10月1日〜2029年9月30日は50%、以降は0%です。</p>
+</section>
+<p class="note">制度の詳細は国税庁の公表資料をご確認ください。</p>
+<script>
+const $=id=>document.getElementById(id),yen=n=>Math.floor(n).toLocaleString("ja-JP");
+function calc(){
+ const a=+$("amt").value||0,r=+$("rate").value,tax=a/1.1*0.1,ded=tax*r,loss=tax-ded;
+ $("res").tBodies[0].innerHTML=[["支払に含まれる消費税額",tax],["控除できる額（経過措置）",ded],["取引先の追加負担（年間）",loss],["追加負担（月あたり）",loss/12],["税抜報酬に対する実質割合",a?loss/(a/1.1)*100:0]]
+ .map((x,i)=>`<tr><td>${x[0]}</td><td>${i==4?x[1].toFixed(1)+"%":yen(x[1])+"円"}</td></tr>`).join("");
+}
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",calc));calc();
+</script>
+</body>
+</html>
