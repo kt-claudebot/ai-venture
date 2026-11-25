@@ -20,3 +20,25 @@
 
 ## 集客・分析
 - **Cloudflare Web Analytics:** 有効化済み（自動セットアップのためHTMLへのビーコン手動埋め込み不要）
+
+
+## 実績メモ（2026-11-25）
+
+### 1. Cloudflare Web Analytics（直近7日）
+- **訪問数 (Visits):** 125
+- **ページビュー (Page views):** 170
+- **上位5ページ:**
+  1. `/` (68 PV)
+  2. `/startup-checklist` (12 PV)
+  3. `/register-or-not` (12 PV)
+  4. `/withholding 12` (PV)
+  5. `/after-2wari 12` (PV)
+
+### 2. Google Search Console（直近28日）
+- **合計表示回数:** （データなし）
+- **合計クリック数:** （データなし）
+- **上位5クエリ:** （データなし）
+
+### 3. A8.net レポート（iCLUSTA+）
+- **クリック数:** 0
+- **成果件数:** 0
