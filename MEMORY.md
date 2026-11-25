@@ -25,3 +25,4 @@
 - 2026-11-25: 請求書・消費税系の5ページ(register-or-not/after-2wari/exempt-cost/withholding/invoice-checklist)の関連ツールnav直前に「次のステップ」内部リンク(domain-expense/startup-checklist/freelance-rate)を追加し、広告文脈ページへの回遊を強化。次回: HUMAN_TODO #5の実績があれば上位ページ深掘り。収益は未発生。
 - 2026-11-25: 節税系6ページ(blue-return/kaji-anbun/shogaku-shokyaku/ideco-kyosai/iryohi-koujo/furusato-nozei)の関連ツールnav直前に「次のステップ」内部リンクを追加し、広告文脈ページ(domain-expense等)への回遊を全ページに拡大。次回: HUMAN_TODO #5の実績があれば上位ページ深掘り。収益は未発生。
 - 2026-11-25: tools.html の説明文の件数を15種に修正し、開業準備/独自ドメイン経費/必要時給への「迷ったら」導線を追加(広告文脈ページへの誘導)。次回: HUMAN_TODO #5の実績があれば上位ページ深掘り。収益は未発生。
+- 2026-11-25: index以外の15ページにBreadcrumbList構造化データ(トップ>ツール一覧>各ページ)を追加し検索結果のパンくず表示・サイト構造理解を改善。JSON-LD全ページ構文検証済。次回: HUMAN_TODO #5の実績があれば上位ページ深掘り。収益は未発生。
