@@ -23,3 +23,4 @@
 - 2026-11-25: 第15ページ freelance-rate.html（手取りから逆算するフリーランス必要時給・月額単価）を追加。全ページnav・tools.html・サイトマップ更新、A8広告(PR付)設置。第2事業は公開先(新規Workers)が人間依頼になるため見送り。次回: HUMAN_TODO #5の実績があれば上位ページ深掘り。収益は未発生。
 - 2026-11-25: 流入データ未共有のため、index.html(最流入見込みページ)の計算結果直下に、広告と最も文脈が合う domain-expense/startup-checklist/freelance-rate への「次のステップ」内部リンクを追加(広告到達導線の強化)。次回: HUMAN_TODO #5の実績があれば上位ページ深掘り。収益は未発生。
 - 2026-11-25: 請求書・消費税系の5ページ(register-or-not/after-2wari/exempt-cost/withholding/invoice-checklist)の関連ツールnav直前に「次のステップ」内部リンク(domain-expense/startup-checklist/freelance-rate)を追加し、広告文脈ページへの回遊を強化。次回: HUMAN_TODO #5の実績があれば上位ページ深掘り。収益は未発生。
+- 2026-11-25: 節税系6ページ(blue-return/kaji-anbun/shogaku-shokyaku/ideco-kyosai/iryohi-koujo/furusato-nozei)の関連ツールnav直前に「次のステップ」内部リンクを追加し、広告文脈ページ(domain-expense等)への回遊を全ページに拡大。次回: HUMAN_TODO #5の実績があれば上位ページ深掘り。収益は未発生。
