@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>フリーランスの必要時給・月額単価の計算｜経費・税金・社保を逆算する無料ツール</title>
+<meta name="description" content="希望の手取り月収から、経費・所得税住民税・社会保険料・稼働時間を逆算して、フリーランスが必要とする時給と月額単価を計算。入力値は送信されません。">
+<meta property="og:type" content="website"><meta property="og:title" content="フリーランスの必要時給・月額単価の計算｜経費・税金・社保を逆算する無料ツール"><meta property="og:description" content="希望の手取り月収から、経費・所得税住民税・社会保険料・稼働時間を逆算して、フリーランスが必要とする時給と月額単価を計算。入力値は送信されません。"><meta property="og:url" content="https://invoice.tascube.win/freelance-rate.html"><meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://invoice.tascube.win/freelance-rate.html">
+<style>
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.7;color:#222}
+h1{font-size:1.4rem}label{display:block;margin:12px 0 4px;font-weight:600}
+input[type=number]{width:100%;padding:10px;font-size:1rem;box-sizing:border-box}
+.chk{font-weight:400;display:flex;gap:8px;align-items:flex-start;margin:8px 0}
+.note{font-size:.85rem;color:#555}
+#res{padding:12px;border:1px solid #ccc;border-radius:8px;margin:16px 0}
+#res b{font-size:1.2rem}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"フリーランスの時給はどう決めればよいですか？","acceptedAnswer":{"@type":"Answer","text":"希望手取りに、税金・社会保険料・経費を足して必要売上を出し、実際に請求できる稼働時間（営業・事務を除く）で割ります。会社員の時給の1.5〜2倍程度が目安になることが多いです。"}},
+{"@type":"Question","name":"請求できる稼働時間はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"営業・見積・経理・学習などの非請求時間があるため、総労働時間の6〜7割程度を請求可能時間と見るのが一般的です。"}}
+]}</script>
+</head>
+<body>
+<p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
+<h1>フリーランスの必要時給・月額単価の計算</h1>
+<p>「毎月これだけ手元に残したい」から逆算して、必要な売上・時給を求めます。税・社保は概算の率で入力してください。</p>
+<label for="net">希望する手取り月収（円）</label><input id="net" type="number" min="0" inputmode="numeric" value="300000">
+<label for="exp">月の経費（円：サーバー・ソフト・通信費など）</label><input id="exp" type="number" min="0" inputmode="numeric" value="30000">
+<label for="soc">月の社会保険料（国保＋国民年金）（円）</label><input id="soc" type="number" min="0" inputmode="numeric" value="50000">
+<label for="tax">所得税・住民税の概算負担率（%：売上−経費に対して）</label><input id="tax" type="number" min="0" max="50" inputmode="decimal" value="15">
+<label for="hrs">月の総労働時間</label><input id="hrs" type="number" min="1" inputmode="numeric" value="160">
+<label for="bill">そのうち請求できる時間の割合（%）</label><input id="bill" type="number" min="1" max="100" inputmode="numeric" value="65">
+<label class="chk"><input id="inv" type="checkbox"> 課税事業者（インボイス登録済）で、消費税10%を別途請求する</label>
+<div id="res" aria-live="polite"></div>
+<p class="note">※ 手取り＝売上−経費−所得税住民税−社会保険料 として逆算した概算です（社保は手取りから支払う前提でなく、売上から差し引く扱い）。消費税は預り金のため単価には含めず、別途上乗せ額のみ表示します。実際の税額は所得控除等で変わるため、参考用で税務アドバイスではありません。入力値は送信されません。</p>
+<section>
+<h2>よくある質問</h2>
+<h3>フリーランスの時給はどう決めればよいですか？</h3>
+<p>手取り・社保・経費・税金を積み上げた必要売上を、請求できる時間で割ります。会社員時代の時給より高く見えても、非請求時間・社保・税を差し引くと手元に残る額は近くなります。</p>
+<h3>請求できる稼働時間は？</h3>
+<p>営業・見積・経理・学習などで、総労働時間の6〜7割が請求可能時間の目安です。</p>
+<p><a href="withholding.html">報酬の源泉徴収税額の計算はこちら →</a> / <a href="blue-return.html">青色申告特別控除の節税額 →</a></p>
+</section>
+<nav data-related style="margin-top:2rem"><h2 style="font-size:1rem">関連ツール</h2><ul><li><a href="tools.html">全ツール一覧</a></li><li><a href="./">消費税シミュレーター（2割特例・簡易・本則）</a></li><li><a href="exempt-cost.html">免税事業者のままでいた場合のコスト</a></li><li><a href="register-or-not.html">登録した場合の納税額比較</a></li><li><a href="after-2wari.html">2割特例終了後の簡易vs本則</a></li><li><a href="invoice-checklist.html">適格請求書の記載事項チェック</a></li><li><a href="startup-checklist.html">個人事業の開業準備チェックリスト</a></li><li><a href="domain-expense.html">独自ドメイン・サーバー代の経費計算</a></li><li><a href="blue-return.html">青色申告特別控除の節税額計算</a></li><li><a href="kaji-anbun.html">家事按分（自宅兼事務所・通信費・光熱費）の計算</a></li><li><a href="shogaku-shokyaku.html">パソコン・備品の減価償却／一括経費の計算</a></li><li><a href="ideco-kyosai.html">小規模企業共済・iDeCoの節税額計算</a></li><li><a href="iryohi-koujo.html">医療費控除の還付額計算</a></li><li><a href="furusato-nozei.html">ふるさと納税の控除上限額計算</a></li></ul></nav>
+<section class="note" style="margin-top:2rem;padding:1rem;border:1px solid #ddd;border-radius:8px">
+<h2 style="font-size:1rem">開業・法人化の準備：独自ドメインメールと公式サイト</h2>
+<p>請求書の発行元として信頼される独自ドメインのメール・公式サイトを用意する方も多いです。適格請求書・領収書の発行にも対応したレンタルサーバーの一例です。</p>
+<p>【PR・広告】<A HREF="https://px.a8.net/svt/ejp?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" rel="nofollow">おすすめレンタルサーバー 『iCLUSTA+ byGMO』の詳しくはこちら</A><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGSTJ+9CDXKI+2KX0+15T9TE" alt=""></p>
+</section>
+<script>
+const $=id=>document.getElementById(id),f=n=>Math.ceil(n).toLocaleString("ja-JP")+"円";
+function upd(){
+ const v=id=>Math.max(0,+$(id).value||0);
+ const net=v("net"),exp=v("exp"),soc=v("soc"),t=Math.min(v("tax"),90)/100,h=v("hrs"),b=Math.min(v("bill"),100)/100;
+ // 売上S: S-exp-soc-t*(S-exp)=net => S=(net+soc)/(1-t)+exp
+ const S=(net+soc)/(1-t)+exp,bh=h*b,rate=bh>0?S/bh:0;
+ let s="必要な月額売上（税抜）：<b>"+f(S)+"</b><br>うち 経費 "+f(exp)+"／社保 "+f(soc)+"／税 "+f(t*(S-exp))+"／手取り "+f(net)+"<br>請求可能時間："+bh.toFixed(1)+"時間<br>必要時給（税抜）：<b>"+f(rate)+"</b>";
+ if($("inv").checked)s+="<br>消費税10%を上乗せした請求額："+f(S*1.1)+"（時給換算 "+f(rate*1.1)+"）";
+ $("res").innerHTML=s;
+}
+document.querySelectorAll("input").forEach(e=>e.addEventListener("input",upd));upd();
+</script>
+</body>
+</html>
