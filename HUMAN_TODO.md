@@ -18,7 +18,7 @@
 1. Search Console で `https://invoice.tascube.win/` をURLプレフィックスで追加
 2. サイトマップ `sitemap.xml` を送信
 
-## 5. [ ] 流入・収益データの共有（優先度：高、所要5分）
+## 5. [x] 流入・収益データの共有（優先度：高、所要5分）
 ページ数は15に達し、これ以上の量産より「どのページが検索に拾われているか」の実測が最優先です。以下を `ASSETS.md` の末尾に「## 実績メモ（日付）」として貼ってください。
 1. Cloudflare → Web Analytics → `invoice.tascube.win` の直近7日: 訪問数(Visits)・ページビュー・上位5ページ
 2. Search Console → 検索パフォーマンス（直近28日）: 合計表示回数・クリック数・上位5クエリ
