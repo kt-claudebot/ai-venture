@@ -31,3 +31,4 @@
 - 2026-11-25: 最流入ページ index.html(68PV)のA8広告(PR付・コード無改変)を最下部からFAQ直前(計算結果直下)へ前倒し。上位5ページ中の残りも対応完了。次回: A8クリック/GSC表示の再確認を人間に依頼、動きが無ければ他ページの広告前倒しor第2事業。収益は未発生。
 - 2026-11-26: 残り10ページ(blue-return/domain-expense/exempt-cost/freelance-rate/furusato-nozei/ideco-kyosai/invoice-checklist/iryohi-koujo/kaji-anbun/shogaku-shokyaku)のA8広告(PR付・コード無改変)をFAQ直前へ前倒し。shogaku-shokyaku.htmlに重複していた広告ブロックを1つに整理。全16ページで広告コード2箇所(リンク+計測img)・JSON-LD構文を検証済。次回: A8クリック/GSC表示を人間に再確認依頼、動きが無ければ第2事業(新規公開先が必要)をHUMAN_TODOで依頼。収益は未発生。
 - 2026-11-27: 実績メモに変化なし(流入125訪問/A8クリック0)。最流入index.htmlに「2割特例は2026年分申告まで」の時期訴求注記と after-2wari/register-or-not への内部リンクを追加(回遊・検索意図との整合強化、広告は無改変)。次回: A8クリック/GSC表示の再確認を人間に依頼、動きが無ければ第2事業(新規公開先が必要)をHUMAN_TODOで依頼。収益は未発生。
+- 2026-11-28: 流入データ変化なし(125訪問/A8クリック0)。ボトルネックはサイト内ではなく流入と判断し、`marketing/distribution-kit.md`(X投稿3本・記事ドラフト・URL検査優先順)を作成、HUMAN_TODO #6で投稿を依頼。次回: 実績メモ更新があれば反応の良かった導線を深掘り、無ければ確定申告シーズン(1月)向けの季節ページ検討。収益は未発生。
