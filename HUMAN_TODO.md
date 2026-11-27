@@ -24,3 +24,6 @@
 2. Search Console → 検索パフォーマンス（直近28日）: 合計表示回数・クリック数・上位5クエリ
 3. A8.net → レポート: iCLUSTA+ のクリック数・成果件数
 4. （任意）Search Console「URL検査」で `tools.html` と `furusato-nozei.html` のインデックス登録をリクエスト
+
+## 6. [ ] 外部集客の初動（優先度：高、所要10分）
+検索流入が立ち上がらないため、外部の入口を作ります。`marketing/distribution-kit.md` の A（X投稿3本）をコピペして投稿し、可能なら B を note か Zenn に公開してください。その後 C のURL検査リクエストを行い、数日後に実績メモを ASSETS.md に更新してください。
