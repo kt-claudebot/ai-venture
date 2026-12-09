@@ -8,7 +8,7 @@
 2. フリーランス向け: 「手取り月◯万円にするには時給いくら必要？ 税・社保・稼働率から逆算する無料計算機 https://invoice.tascube.win/freelance-rate.html」
 3. 確定申告前: 「ふるさと納税の上限額・医療費控除の還付額・青色申告の節税額、全部ブラウザだけで計算できる無料ツール一覧 https://invoice.tascube.win/tools.html」
 
-## B. note / Qiita / Zenn 記事ドラフト
+## B. note / Qiita / Zenn 記事ドラフト（完成原稿: `marketing/article-2wari-vs-kani.md`、そのまま貼付可）
 タイトル案: 「【2026年分が最後】2割特例と簡易課税、結局どっちが得？ 無料シミュレーターで比較」
 構成:
 1. 2割特例の期限（個人事業主は2026年分申告まで）と経過措置の流れ
