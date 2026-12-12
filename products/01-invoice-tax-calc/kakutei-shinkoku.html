@@ -23,6 +23,7 @@ h1{font-size:1.4rem}.chk{display:flex;gap:8px;align-items:flex-start;margin:8px 
 <p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
 <h1>個人事業主の確定申告 準備チェックリスト（2026年分）</h1>
 <p>2026年分（2026年1月〜12月）の確定申告は、2027年の2月16日〜3月15日が原則の申告期間です。年内にできる準備を早めに済ませましょう。</p>
+<p id="cd" class="note" style="font-weight:bold"></p>
 <h2>年内（12月）にやること</h2>
 <label class="chk"><input type="checkbox" class="c"> 事業用口座・クレジットカードの明細を確認し、未記帳の取引を洗い出す</label>
 <label class="chk"><input type="checkbox" class="c"> 年内に支払いたい経費・備品を検討（<a href="shogaku-shokyaku.html">PC・備品の一括経費計算</a>）</label>
@@ -57,6 +58,9 @@ h1{font-size:1.4rem}.chk{display:flex;gap:8px;align-items:flex-start;margin:8px 
 const cs=[...document.querySelectorAll(".c")],s=document.getElementById("score");
 function upd(){const n=cs.filter(c=>c.checked).length;s.textContent=n===cs.length?cs.length+"/"+cs.length+" 準備完了です。":n+"/"+cs.length+" 完了。残り"+(cs.length-n)+"項目です。"}
 cs.forEach(c=>c.addEventListener("change",upd));upd();
+(function(){var e=document.getElementById("cd"),t=new Date(),y=t.getFullYear(),d=Math.ceil((new Date(y,11,31,23,59,59)-t)/864e5);
+e.textContent=t.getMonth()===11?"【年内期限】2026年分の年内対応（ふるさと納税・iDeCo・備品購入など）は12月31日まで。今日を含めて残り"+d+"日です。":"年内対応の締切（12月31日）まで残り"+d+"日です。";
+if(y!==2026&&t.getMonth()!==11)e.textContent="";})();
 </script>
 </body>
 </html>
