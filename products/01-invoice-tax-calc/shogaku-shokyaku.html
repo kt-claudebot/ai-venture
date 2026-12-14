@@ -22,6 +22,7 @@ h1{font-size:1.4rem}label{display:block;margin:10px 0}input,select{font-size:1re
 <p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
 <h1>パソコン・備品の減価償却／一括経費シミュレーター</h1>
 <p>購入金額と条件を入れると、今年の経費にできる金額と節税額の目安を計算します。</p>
+<p class="note" id="cd2" style="font-weight:bold"></p>
 <p class="note"><strong>2026年分の経費にするには、12月31日までに事業で使い始めていること（事業の用に供した日）が必要です。</strong>購入しただけで未使用の場合は翌年分になります。特例の上限は制度改正で変わることがあるため最新情報も確認してください。あわせて<a href="kakutei-shinkoku.html">確定申告の準備チェックリスト</a>もどうぞ。</p>
 <label>購入金額（税込・1個または1組あたり）<input id="price" type="number" min="0" value="250000" step="1000"> 円</label>
 <label>耐用年数
@@ -60,5 +61,6 @@ exp*=b;const next=(price<100000||(blue&&price<lim))?0:Math.min(price*b/life,pric
 $("out").innerHTML="適用される扱い: "+kind+"<br>今年の経費額: "+f(exp)+"<br>節税額の目安（今年）: "+f(exp*r)+"<br>翌年以降の年間経費（目安）: "+f(next);}
 ["price","life","month","limit","blue","biz","rate"].forEach(x=>$(x).addEventListener("input",calc));calc();
 </script>
+<script>(function(){var e=document.getElementById("cd2"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】2026年分は12月31日まで。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>

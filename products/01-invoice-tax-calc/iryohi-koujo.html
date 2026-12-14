@@ -23,6 +23,7 @@ h1{font-size:1.4rem}label{display:block;margin:10px 0}input,select{font-size:1re
 <p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
 <h1>医療費控除 還付額シミュレーター</h1>
 <p>年間の医療費と所得を入れると、医療費控除額と所得税・住民税の節税（還付）額の目安を計算します。</p>
+<p class="note" id="cd2" style="font-weight:bold"></p>
 <p class="note"><strong>2026年分の医療費控除は、12月31日までに支払った医療費が対象です。</strong>年内に支払い済みの医療費（実際に支払った日で判定）を集計しましょう。あわせて<a href="kakutei-shinkoku.html">確定申告の準備チェックリスト</a>で年内にやることも確認できます。</p>
 <label>1年間に支払った医療費の合計<input id="m" type="number" min="0" value="250000" step="10000"> 円</label>
 <label>保険金・高額療養費などで補填された額<input id="h" type="number" min="0" value="0" step="10000"> 円</label>
@@ -51,5 +52,6 @@ function calc(){const net=Math.max(0,v("m")-v("h")),th=Math.min(100000,v("i")*0.
 $("out").innerHTML="補填後の医療費: "+f(net)+"<br>足切り額: "+f(th)+"<br>医療費控除額: "+f(d)+"<br>所得税の軽減額（目安）: "+f(d*r)+"<br>住民税の軽減額（目安）: "+f(d*0.10)+"<br>節税額の合計（目安）: "+f(d*(r+0.10));}
 ["m","h","i","rate"].forEach(x=>$(x).addEventListener("input",calc));calc();
 </script>
+<script>(function(){var e=document.getElementById("cd2"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】2026年分は12月31日まで。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>
