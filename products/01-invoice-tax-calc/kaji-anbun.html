@@ -22,6 +22,7 @@ h1{font-size:1.4rem}label{display:block;margin:10px 0}input,select{font-size:1re
 <p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
 <h1>家事按分シミュレーター（自宅兼事務所）</h1>
 <p>月額の支出と事業使用割合を入れると、年間で経費にできる金額と節税額の目安を計算します。</p>
+<p class="note" id="cd2" style="font-weight:bold"></p>
 <p class="note"><strong>2026年分の家事按分は、12月31日までの1年間の支出が対象です。</strong>年間の家賃・光熱費・通信費の領収書や明細を年内に整理しておくと申告がスムーズです。あわせて<a href="kakutei-shinkoku.html">確定申告の準備チェックリスト</a>も確認できます。</p>
 <label>家賃（月額）<input id="rent" type="number" min="0" value="80000" step="1000"> 円</label>
 <label>電気・ガス・水道（月額）<input id="util" type="number" min="0" value="15000" step="500"> 円</label>
@@ -52,5 +53,6 @@ function calc(){const a=p("areaPct"),n=p("netPct"),h=(v("rent")+v("util"))*12*a,
 $("out").innerHTML="家賃・光熱費の経費算入額（年）: "+f(h)+"<br>通信費の経費算入額（年）: "+f(c)+"<br>経費にできる合計（年）: "+f(t)+"<br>節税額の目安（年）: "+f(s);}
 ["rent","util","net","areaPct","netPct","rate"].forEach(x=>$(x).addEventListener("input",calc));calc();
 </script>
+<script>(function(){var e=document.getElementById("cd2"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】2026年分は12月31日まで。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>
