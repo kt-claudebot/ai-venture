@@ -42,6 +42,7 @@ table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #
 </select>
 <table id="res"><thead><tr><th>方式</th><th>納税額（円）</th></tr></thead><tbody></tbody></table>
 <p class="note" style="margin:8px 0">次のステップ：<a href="domain-expense.html">独自ドメイン・サーバー代の経費計算</a>／<a href="startup-checklist.html">開業準備チェックリスト</a>／<a href="freelance-rate.html">必要時給の逆算</a></p>
+<p class="note" id="cd3" style="font-weight:bold"></p>
 <p class="note" style="margin:8px 0">⚠ 個人事業主の2割特例は<strong>2026年分の申告（2027年3月の確定申告）まで</strong>。2027年分以降は簡易課税か本則課税になるため、<a href="after-2wari.html">2027年以降の簡易課税vs本則課税の損益分岐</a>と、<a href="register-or-not.html">登録した場合の納税額比較</a>もあわせて確認しておくと安心です。</p>
 <div class="box">
 <strong>免税事業者からの仕入の経過措置</strong>（本則課税のみ）<br>
@@ -94,5 +95,6 @@ function calc(){
 }
 document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",calc));calc();
 </script>
+<script>(function(){var e=document.getElementById("cd3"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】2割特例が使える最後の年（2026年分）は12月31日まで。簡易課税の選択届出も年内が期限です。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>
