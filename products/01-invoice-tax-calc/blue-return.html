@@ -22,6 +22,7 @@ h1{font-size:1.4rem}label{display:block;margin:10px 0}input,select{font-size:1re
 <p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
 <h1>青色申告特別控除の節税額シミュレーター</h1>
 <p>控除前の事業所得と控除額を選ぶと、所得税・住民税のおおよその節税額を計算します。白色申告（控除なし）との差額の目安です。</p>
+<p class="note" id="cd3" style="font-weight:bold"></p>
 <p class="note"><strong>2026年分の青色申告特別控除は、複式簿記での記帳とe-Tax申告（または電子帳簿保存）などの要件を満たすことで65万円になります。</strong>12月末までに帳簿の整理を進めておきましょう。あわせて<a href="kakutei-shinkoku.html">確定申告の準備チェックリスト</a>も確認できます。</p>
 <label>控除前の事業所得（売上−経費）<input id="inc" type="number" min="0" value="4000000" step="10000"> 円</label>
 <label>青色申告特別控除
@@ -50,5 +51,6 @@ function calc(){const i=Math.max(0,+$("inc").value||0),d=Math.min(i,+$("ded").va
 $("out").innerHTML="適用される控除額: "+f(d)+"<br>節税額（目安・白色との差）: "+f(s)+"<br>控除後の所得: "+f(i-d);}
 ["inc","ded","rate"].forEach(x=>$(x).addEventListener("input",calc));calc();
 </script>
+<script>(function(){var e=document.getElementById("cd3"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】2026年分の帳簿整理・開業届／申請は12月31日まで。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>
