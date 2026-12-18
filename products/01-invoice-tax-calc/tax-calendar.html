@@ -40,6 +40,7 @@ h1{font-size:1.4rem}.chk{display:flex;gap:8px;align-items:flex-start;margin:8px 
 <li>青色申告承認申請書：開業日から2か月以内（1/1〜1/15開業なら3/15まで）が目安（<a href="blue-return.html">青色申告の節税額</a>）</li>
 <li>適格請求書発行事業者の登録：登録後は消費税の申告が必要（<a href="register-or-not.html">登録した場合の納税額</a>・<a href="./">2割特例の比較</a>）</li>
 </ul>
+<p class="note" id="cd9" style="font-weight:bold"></p>
 <p class="note">年末の準備は <a href="kakutei-shinkoku.html">確定申告 準備チェックリスト（2026年分）</a> へ。</p>
 <p class="note">※ 期限・要件は税制改正や自治体により変更されます。必ず国税庁・お住まいの自治体の公式情報をご確認ください。本ページは一般的な情報提供で、税務アドバイスではありません。</p>
 <section class="note" style="margin:2rem 0;padding:1rem;border:1px solid #ddd;border-radius:8px">
@@ -58,5 +59,6 @@ h1{font-size:1.4rem}.chk{display:flex;gap:8px;align-items:flex-start;margin:8px 
 <script>
 const m=new Date().getMonth()+1,e=document.querySelector('.mo[data-m="'+m+'"]');if(e)e.classList.add("now");
 </script>
+<script>(function(){var e=document.getElementById("cd9"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】12月31日はふるさと納税・iDeCo・小規模企業共済の払込期限、簡易課税選択届出書の提出期限です。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>
