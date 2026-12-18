@@ -25,6 +25,7 @@ input[type=number]{width:100%;padding:10px;font-size:1rem;box-sizing:border-box}
 <body>
 <p class="note"><a href="/">← インボイス消費税シミュレーターへ</a></p>
 <h1>フリーランスの必要時給・月額単価の計算</h1>
+<p class="note" id="cd9" style="font-weight:bold"></p>
 <p class="note"><strong>年末は来年の単価・契約を見直す好機です。</strong>確定申告で今年の所得と経費を確認すると、必要な売上の目安が見えてきます。年末の準備は<a href="kakutei-shinkoku.html">確定申告の準備チェックリスト</a>へ。</p>
 <p>「毎月これだけ手元に残したい」から逆算して、必要な売上・時給を求めます。税・社保は概算の率で入力してください。</p>
 <label for="net">希望する手取り月収（円）</label><input id="net" type="number" min="0" inputmode="numeric" value="300000">
@@ -63,5 +64,6 @@ function upd(){
 }
 document.querySelectorAll("input").forEach(e=>e.addEventListener("input",upd));upd();
 </script>
+<script>(function(){var e=document.getElementById("cd9"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】来年の単価・契約の見直しは年内が好機です。12/31まで今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>
