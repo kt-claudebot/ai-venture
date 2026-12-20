@@ -50,6 +50,6 @@ const e=c*r,save=e*(t+0.10);
 $("out").innerHTML="経費にできる額: "+f(e)+"<br>税の軽減額（目安）: "+f(save)+"<br>実質負担額（目安）: "+f(c-save)+"（月あたり "+f((c-save)/12)+"）";}
 ["cost","ratio","rate"].forEach(i=>$(i).addEventListener("input",calc));calc();
 </script>
-<script>(function(){var e=document.getElementById("cd2"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】2026年分は12月31日まで。今日を含めて残り"+d+"日です。";})();</script>
+<script>(function(){var e=document.getElementById("cd2"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d<=0)e.textContent="【お知らせ】2026年分の年内期限（12月31日）は過ぎました。2027年分に向けて、年初から準備しましょう。";else if(d<=60)e.textContent="【年内期限】2026年分は12月31日まで。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>
