@@ -51,6 +51,6 @@ function calc(){const i=Math.max(0,+$("inc").value||0),d=Math.min(i,+$("ded").va
 $("out").innerHTML="適用される控除額: "+f(d)+"<br>節税額（目安・白色との差）: "+f(s)+"<br>控除後の所得: "+f(i-d);}
 ["inc","ded","rate"].forEach(x=>$(x).addEventListener("input",calc));calc();
 </script>
-<script>(function(){var e=document.getElementById("cd3"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】2026年分の帳簿整理・開業届／申請は12月31日まで。今日を含めて残り"+d+"日です。";})();</script>
+<script>(function(){var e=document.getElementById("cd3"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d<=0)e.textContent="【お知らせ】2026年分の年内期限（12月31日）は過ぎました。2027年分に向けて、年初から準備しましょう。";else if(d<=60)e.textContent="【年内期限】2026年分の帳簿整理・開業届／申請は12月31日まで。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>

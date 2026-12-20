@@ -59,6 +59,6 @@ h1{font-size:1.4rem}.chk{display:flex;gap:8px;align-items:flex-start;margin:8px 
 <script>
 const m=new Date().getMonth()+1,e=document.querySelector('.mo[data-m="'+m+'"]');if(e)e.classList.add("now");
 </script>
-<script>(function(){var e=document.getElementById("cd9"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】12月31日はふるさと納税・iDeCo・小規模企業共済の払込期限、簡易課税選択届出書の提出期限です。今日を含めて残り"+d+"日です。";})();</script>
+<script>(function(){var e=document.getElementById("cd9"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d<=0)e.textContent="【お知らせ】2026年分の年内期限（12月31日）は過ぎました。2027年分に向けて、年初から準備しましょう。";else if(d<=60)e.textContent="【年内期限】12月31日はふるさと納税・iDeCo・小規模企業共済の払込期限、簡易課税選択届出書の提出期限です。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>

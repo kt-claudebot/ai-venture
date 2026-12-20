@@ -72,6 +72,6 @@ function calc(){
 }
 document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",calc));calc();
 </script>
-<script>(function(){var e=document.getElementById("cd2"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内】2026年分は12月31日まで。2割特例を使える最後の年です。今日を含めて残り"+d+"日です。";})();</script>
+<script>(function(){var e=document.getElementById("cd2"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d<=0)e.textContent="【お知らせ】2026年分の年内期限（12月31日）は過ぎました。2027年分に向けて、年初から準備しましょう。";else if(d<=60)e.textContent="【年内】2026年分は12月31日まで。2割特例を使える最後の年です。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>

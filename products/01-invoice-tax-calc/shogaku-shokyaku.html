@@ -61,6 +61,6 @@ exp*=b;const next=(price<100000||(blue&&price<lim))?0:Math.min(price*b/life,pric
 $("out").innerHTML="適用される扱い: "+kind+"<br>今年の経費額: "+f(exp)+"<br>節税額の目安（今年）: "+f(exp*r)+"<br>翌年以降の年間経費（目安）: "+f(next);}
 ["price","life","month","limit","blue","biz","rate"].forEach(x=>$(x).addEventListener("input",calc));calc();
 </script>
-<script>(function(){var e=document.getElementById("cd2"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d>0&&d<=60)e.textContent="【年内期限】2026年分は12月31日まで。今日を含めて残り"+d+"日です。";})();</script>
+<script>(function(){var e=document.getElementById("cd2"),t=new Date(),d=Math.ceil((new Date(2026,11,31,23,59,59)-t)/864e5);if(d<=0)e.textContent="【お知らせ】2026年分の年内期限（12月31日）は過ぎました。2027年分に向けて、年初から準備しましょう。";else if(d<=60)e.textContent="【年内期限】2026年分は12月31日まで。今日を含めて残り"+d+"日です。";})();</script>
 </body>
 </html>
